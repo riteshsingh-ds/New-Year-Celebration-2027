@@ -1,0 +1,15 @@
+:root{color-scheme:dark;--gold:#f6c453}*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font:17px/1.5 Mukta,sans-serif;color:#f3ecff;text-align:center;background:radial-gradient(circle at 80% 0,#43247a,transparent 45%),#070a1c}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(var(--gold) 1px,transparent 2px);background-size:90px 110px,170px 130px;animation:tw 3s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.15}to{opacity:.5}}
+main{position:relative;max-width:760px;margin:auto;padding:32px 16px}h1,h2{font-family:'Cinzel Decorative',serif;color:var(--gold);line-height:1.25;overflow-wrap:anywhere}h1{font-size:clamp(1.7rem,6vw,2.8rem)}
+section{max-width:480px;margin:24px auto;padding:20px;display:grid;gap:12px;border:1px solid #ffffff2b;border-radius:20px;background:#ffffff0d;backdrop-filter:blur(12px)}
+label{display:grid;gap:4px;text-align:left}input,textarea,select,button{font:inherit;color:inherit;border-radius:10px;padding:10px 12px;border:1px solid #ffffff40;background:#121030;min-width:0}
+button{cursor:pointer}button:disabled{opacity:.45;cursor:default}.gold{background:linear-gradient(100deg,#d99d2b,#ffe39a);color:#1b1230;font-weight:700;border:0}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}a{color:var(--gold);margin:0 6px}canvas{width:100%;height:auto;border-radius:8px}
+.row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:12px 0}
+.gift{width:130px;height:110px;margin:60px auto 30px;position:relative;transform:perspective(500px) rotateX(-8deg)}
+.gift i,.gift b{position:absolute;left:0;right:0;background:linear-gradient(90deg,#6d3fc4 42%,var(--gold) 42% 58%,#4b2794 58%)}
+.gift i{bottom:0;height:88px}.gift b{top:0;height:28px;margin:0 -8px;transition:.8s;box-shadow:0 4px 8px #0008}.gift.open b{transform:translateY(-55px) rotate(-22deg);opacity:0}
+footer{position:relative;padding:24px 16px;font-size:.9rem}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
